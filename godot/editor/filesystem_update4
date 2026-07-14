@@ -1,0 +1,16 @@
+res://Scenes/Levels/level_01_room.tscn
+res://transition.gdshader
+res://Extra/level_01_tileset.tres
+res://Shaders/background.gdshader
+res://Scenes/Levels/room.gd
+res://Scenes/Arena/arena.gd
+res://Autoloads/event_bus.gd
+res://Scenes/Arena/arena.tscn
+res://Scenes/Player/player_base.tscn
+res://Scenes/UI/map_cell/map_cell.tscn
+res://Scenes/UI/map_cell/map_cell.gd
+res://Scenes/Arena/map_controller.gd
+res://Scenes/Props/plant_1.tscn
+res://Scenes/Props/prop.gd
+res://Data/Level/level_data.gd
+res://Data/Level/level_01.tres

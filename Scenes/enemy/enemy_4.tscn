@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://4lwysolh448r"]
+
+[ext_resource type="PackedScene" uid="uid://bng6gt3j8ubfv" path="res://Scenes/enemy/enemy1.tscn" id="1_odbio"]
+[ext_resource type="Texture2D" uid="uid://dt305ttjc2qw7" path="res://Sprites/Enemies/Sprites/tile_0015.png" id="2_poilg"]
+[ext_resource type="Texture2D" uid="uid://xo043uc37wpm" path="res://Sprites/Enemies/Sprites/tile_0014.png" id="3_drj0n"]
+[ext_resource type="Texture2D" uid="uid://cijt4b5liatug" path="res://Sprites/Enemies/Sprites/tile_0012.png" id="4_8ygea"]
+[ext_resource type="Texture2D" uid="uid://dlawjfchfn4so" path="res://Sprites/Enemies/Sprites/tile_0013.png" id="5_mg4ft"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_80jc6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_poilg")
+}],
+"loop": false,
+"name": &"die",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_drj0n")
+}],
+"loop": false,
+"name": &"hurt",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_8ygea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mg4ft")
+}],
+"loop": true,
+"name": &"move",
+"speed": 10.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hayum"]
+size = Vector2(16, 20)
+
+[node name="enemy4" unique_id=468787777 instance=ExtResource("1_odbio")]
+
+[node name="AnimatedSprite2D" parent="." index="1" unique_id=1318936456]
+sprite_frames = SubResource("SpriteFrames_80jc6")
+animation = &"move"
+
+[node name="CollisionShape2D" parent="." index="2" unique_id=1241320472]
+position = Vector2(0, -4)
+
+[node name="CollisionShape2D" parent="playerdetector" parent_id_path=PackedInt32Array(168247376) index="0" unique_id=701016355]
+position = Vector2(1, -9)
+shape = SubResource("RectangleShape2D_hayum")
