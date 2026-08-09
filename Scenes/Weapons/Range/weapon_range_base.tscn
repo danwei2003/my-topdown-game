@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://c5q4vtnhqbwpd"]
+[gd_scene format=3 uid="uid://c5q4vtnhqbwpd"]
 
 [ext_resource type="Script" uid="uid://bd210br1dlkvt" path="res://Scenes/Weapons/Range/weapon_range.gd" id="1_sekn8"]
 

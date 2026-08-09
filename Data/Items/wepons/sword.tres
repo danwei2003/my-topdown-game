@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c3f74sjueem2y"]
+
+[ext_resource type="Texture2D" uid="uid://j2nncy7g52vk" path="res://Imgs/items/sword.png" id="1_vexe8"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_udtjf"]
+
+[resource]
+script = ExtResource("2_udtjf")
+id = "sword"
+item_name = "劍"
+icon = ExtResource("1_vexe8")
+hand_type = 1
+max_stack = 1
+description = "一把練習用劍，威力有限。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

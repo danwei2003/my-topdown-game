@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://dynbmw48cmebr"]
+
+[ext_resource type="Texture2D" uid="uid://dwdu7dv1um3uk" path="res://Imgs/buldings/Obj_img7.png" id="1_705s1"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_pfbty"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_71bxt"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="4_75ki7"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_pfbty")
+item = ExtResource("3_71bxt")
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("4_75ki7")
+id = "obj_7"
+building_name = "鳥站架"
+icon = ExtResource("1_705s1")
+description = "給朋友一個家"
+recipe = Array[ExtResource("2_pfbty")]([SubResource("Resource_rr1bc")])
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

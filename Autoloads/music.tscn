@@ -1,4 +1,4 @@
-[gd_scene load_steps=2 format=3 uid="uid://dl0h2btnc3q2o"]
+[gd_scene format=3 uid="uid://dl0h2btnc3q2o"]
 
 [ext_resource type="AudioStream" uid="uid://dvdn8parrbyvc" path="res://Sounds/Bg Music.mp3" id="1_8261y"]
 

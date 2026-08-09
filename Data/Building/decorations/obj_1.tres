@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://dk8s74mhynbaf"]
+
+[ext_resource type="Texture2D" uid="uid://d35paybqfrfdu" path="res://Imgs/buldings/Obj_img1.png" id="1_qi7sv"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="2_dgfl7"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="3_ynobq"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="4_21wds"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("3_ynobq")
+item = ExtResource("2_dgfl7")
+amount = 10
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("4_21wds")
+id = "obj_1"
+building_name = "工作臺"
+icon = ExtResource("1_qi7sv")
+description = "修復飛船"
+recipe = Array[Resource]([SubResource("Resource_rr1bc")])
+special_effect = "製作裝飾"
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

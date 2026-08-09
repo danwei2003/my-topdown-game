@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b6ftxqk3kjnqe"]
+
+[ext_resource type="Texture2D" uid="uid://cerw3wj6rxpn2" path="res://_UiSystem/Imgs/packageBg.png" id="1_12xni"]
+[ext_resource type="Script" uid="uid://bsbuow4tx3jge" path="res://_UiSystem/packageSystem/Intro.gd" id="1_42o4r"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ofqnr"]
+texture = ExtResource("1_12xni")
+
+[node name="Intro" type="Control" unique_id=78814147 groups=["ItemIntroPanel"]]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_42o4r")
+
+[node name="IntroPanel" type="PanelContainer" parent="." unique_id=72628502]
+custom_minimum_size = Vector2(380, 100)
+layout_mode = 1
+offset_right = 380.0
+offset_bottom = 184.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_ofqnr")
+
+[node name="M" type="MarginContainer" parent="IntroPanel" unique_id=1907192310]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="V" type="VBoxContainer" parent="IntroPanel/M" unique_id=2017007659]
+layout_mode = 2
+
+[node name="title" type="Label" parent="IntroPanel/M/V" unique_id=1401414890]
+custom_minimum_size = Vector2(320, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.8918333, 0.41000003, 1)
+theme_override_font_sizes/font_size = 25
+text = "物品名"
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Control" type="Control" parent="IntroPanel/M/V" unique_id=1235187101]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="intro" type="Label" parent="IntroPanel/M/V" unique_id=2131683286]
+custom_minimum_size = Vector2(320, 30)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "無詳細介紹。"
+autowrap_mode = 3
+
+[node name="Control2" type="Control" parent="IntroPanel/M/V" unique_id=417897148]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="acount" type="Label" parent="IntroPanel/M/V" unique_id=1654937321]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.5786667, 0.20999998, 1)
+theme_override_font_sizes/font_size = 20
+text = "持有數量"
+vertical_alignment = 1
+autowrap_mode = 3

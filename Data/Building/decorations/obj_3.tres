@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://5jftnaxwae1l"]
+
+[ext_resource type="Texture2D" uid="uid://deil7f8e3r1bj" path="res://Imgs/buldings/Obj_img3.png" id="1_noynu"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_mic0y"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_sgbdv"]
+[ext_resource type="Resource" uid="uid://dp68jk2kwncuo" path="res://Data/Items/meterials/metal.tres" id="4_et83p"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="5_w82sn"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_mic0y")
+item = ExtResource("3_sgbdv")
+amount = 10
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[sub_resource type="Resource" id="Resource_pk65k"]
+script = ExtResource("2_mic0y")
+item = ExtResource("4_et83p")
+amount = 5
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("5_w82sn")
+id = "obj_3"
+building_name = "展示架"
+icon = ExtResource("1_noynu")
+description = "放戰利品的"
+recipe = Array[ExtResource("2_mic0y")]([SubResource("Resource_rr1bc"), SubResource("Resource_pk65k")])
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

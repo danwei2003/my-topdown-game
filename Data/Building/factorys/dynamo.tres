@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://vdr5txrijyp6"]
+
+[ext_resource type="Texture2D" uid="uid://cvn3c3p4u5r2o" path="res://Imgs/buldings/Dynamo.png" id="1_4o0k5"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="1_tpaen"]
+
+[sub_resource type="GDScript" id="GDScript_4o0k5"]
+
+[resource]
+script = ExtResource("1_tpaen")
+building_name = "dynamo"
+icon = ExtResource("1_4o0k5")
+build_type = 1
+description_title = "發電機"
+description = "電能是每個機器的生命。"
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

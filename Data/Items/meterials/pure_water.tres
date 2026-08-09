@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://mjrl8tpge7kx"]
+
+[ext_resource type="Texture2D" uid="uid://d2v8gto7xf4pn" path="res://Imgs/items/pure_water.png" id="1_h55d7"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_ldyxe"]
+
+[resource]
+script = ExtResource("2_ldyxe")
+id = "pure_water"
+item_name = "純淨水"
+icon = ExtResource("1_h55d7")
+stackable = true
+description = "資源。\\n可用於修復基地。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

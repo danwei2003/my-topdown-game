@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cerexkt2doo8a"]
+
+[ext_resource type="Texture2D" uid="uid://pk12lftsaeb3" path="res://Imgs/items/Gem.png" id="1_kd3s2"]
+[ext_resource type="Script" uid="uid://c5ljdckxbws5d" path="res://_BaseSystem/Templates/price.gd" id="1_r0o1l"]
+
+[node name="Price1" type="HBoxContainer" unique_id=231080140]
+custom_minimum_size = Vector2(0, 30)
+theme_override_constants/separation = 4
+alignment = 1
+script = ExtResource("1_r0o1l")
+
+[node name="Icon" type="TextureRect" parent="." unique_id=1901811172]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+texture = ExtResource("1_kd3s2")
+expand_mode = 2
+
+[node name="Price" type="Label" parent="." unique_id=1844330681]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "100"
+vertical_alignment = 1
+
+[node name="Have" type="Label" parent="." unique_id=1662548580]
+layout_mode = 2
+theme_override_font_sizes/font_size = 17
+text = "(999)"
+vertical_alignment = 1

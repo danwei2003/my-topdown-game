@@ -1,0 +1,14 @@
+join testCharacter left
+[wait_input]
+join testCharacter center
+testCharacter: ???\:我是測試員\
+???\:我重生了\
+???\:重生到廢棄的飛船裡。
+update testCharacter [animation="Shake X"]
+testCharacter: 你好嗎
+- 動作Tada
+	update testCharacter [animation="Tada" length="1.0" repeat="2"]
+	testCharacter: 很好
+- 動作Shake X
+	update testCharacter [animation="Shake X"]
+	testCharacter: 好吧

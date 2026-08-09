@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://dbc1fytutlj47"]
+
+[ext_resource type="Texture2D" uid="uid://60w7bgrjq334" path="res://Imgs/buldings/Obj_img6.png" id="1_4uho1"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_yhlrx"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_xya0t"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="4_re80w"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_yhlrx")
+item = ExtResource("3_xya0t")
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("4_re80w")
+id = "obj_6"
+building_name = "鐵砧"
+icon = ExtResource("1_4uho1")
+description = "修復破損的武器"
+recipe = Array[ExtResource("2_yhlrx")]([SubResource("Resource_rr1bc")])
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

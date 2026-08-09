@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="WeaponData" load_steps=4 format=3 uid="uid://bu6cv2iwmqsex"]
+[gd_resource type="Resource" script_class="WeaponData" format=3 uid="uid://bu6cv2iwmqsex"]
 
 [ext_resource type="PackedScene" uid="uid://b6txr0k568n3g" path="res://Scenes/Bullets/bullet_shotgun.tscn" id="1_eiipy"]
 [ext_resource type="Texture2D" uid="uid://bbv84wvnnbldm" path="res://Sprites/Weapons/Tiles/tile_0007.png" id="1_fuw24"]

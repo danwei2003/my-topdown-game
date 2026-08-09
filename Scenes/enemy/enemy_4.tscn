@@ -1,10 +1,12 @@
 [gd_scene format=3 uid="uid://4lwysolh448r"]
 
 [ext_resource type="PackedScene" uid="uid://bng6gt3j8ubfv" path="res://Scenes/enemy/enemy1.tscn" id="1_odbio"]
+[ext_resource type="Resource" uid="uid://hmfc37f60wmn" path="res://Data/Weapons/Enemy/enemy_pistol.tres" id="2_drj0n"]
 [ext_resource type="Texture2D" uid="uid://dt305ttjc2qw7" path="res://Sprites/Enemies/Sprites/tile_0015.png" id="2_poilg"]
 [ext_resource type="Texture2D" uid="uid://xo043uc37wpm" path="res://Sprites/Enemies/Sprites/tile_0014.png" id="3_drj0n"]
 [ext_resource type="Texture2D" uid="uid://cijt4b5liatug" path="res://Sprites/Enemies/Sprites/tile_0012.png" id="4_8ygea"]
 [ext_resource type="Texture2D" uid="uid://dlawjfchfn4so" path="res://Sprites/Enemies/Sprites/tile_0013.png" id="5_mg4ft"]
+[ext_resource type="PackedScene" uid="uid://c8potusltmnuf" path="res://Scenes/Weapons/weapon_controller.tscn" id="6_poilg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_80jc6"]
 animations = [{
@@ -37,17 +39,38 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hayum"]
-size = Vector2(16, 20)
+size = Vector2(7.1167192, 9.657274)
 
 [node name="enemy4" unique_id=468787777 instance=ExtResource("1_odbio")]
+enemy_type = "Weapon"
+dead_texture = ExtResource("2_poilg")
+weapon = ExtResource("2_drj0n")
 
 [node name="AnimatedSprite2D" parent="." index="1" unique_id=1318936456]
+position = Vector2(-4, -12)
 sprite_frames = SubResource("SpriteFrames_80jc6")
 animation = &"move"
 
 [node name="CollisionShape2D" parent="." index="2" unique_id=1241320472]
-position = Vector2(0, -4)
+position = Vector2(-4, -9.333334)
 
-[node name="CollisionShape2D" parent="playerdetector" parent_id_path=PackedInt32Array(168247376) index="0" unique_id=701016355]
-position = Vector2(1, -9)
+[node name="playerdetector" parent="." index="3" unique_id=168247376]
+position = Vector2(2, 6.666667)
+
+[node name="CollisionShape2D" parent="playerdetector" index="0" unique_id=701016355]
+position = Vector2(-2.3313403, -7.846535)
+scale = Vector2(1.0000002, 1)
 shape = SubResource("RectangleShape2D_hayum")
+
+[node name="EnemyDector" parent="." index="4" unique_id=257622221]
+position = Vector2(-2, -12.666666)
+
+[node name="CollisionShape2D" parent="EnemyDector" index="0" unique_id=1458006952]
+position = Vector2(-1.3333335, -9.536743e-07)
+scale = Vector2(1, 1.004)
+
+[node name="HealthBar" parent="." index="6" unique_id=1965284851]
+offset_left = -14.666666
+offset_right = 5.333334
+
+[node name="WeaponController" parent="." index="8" unique_id=1111186362 instance=ExtResource("6_poilg")]

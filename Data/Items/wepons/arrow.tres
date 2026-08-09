@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dkaqa8vcjm72n"]
+
+[ext_resource type="Texture2D" uid="uid://c4keavsx8hutm" path="res://Imgs/items/arrow.png" id="1_ngw8p"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_7ievj"]
+
+[resource]
+script = ExtResource("2_7ievj")
+id = "arrow"
+item_name = "箭矢"
+icon = ExtResource("1_ngw8p")
+hand_type = 1
+max_stack = 1
+description = "需配合弓使用。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

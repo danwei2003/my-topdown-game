@@ -37,14 +37,31 @@ animations = [{
 }]
 
 [node name="enemy2" unique_id=468787777 instance=ExtResource("1_pa443")]
+enemy_type = "Chase"
+dead_texture = ExtResource("2_ifuq6")
 
 [node name="AnimatedSprite2D" parent="." index="1" unique_id=1318936456]
+position = Vector2(0, -12)
 sprite_frames = SubResource("SpriteFrames_bo8ws")
 animation = &"move"
 autoplay = ""
 
 [node name="CollisionShape2D" parent="." index="2" unique_id=1241320472]
-position = Vector2(0, -8)
+position = Vector2(0, -10.666667)
 
-[node name="CollisionShape2D" parent="playerdetector" parent_id_path=PackedInt32Array(168247376) index="0" unique_id=701016355]
-position = Vector2(0, -12)
+[node name="playerdetector" parent="." index="3" unique_id=168247376]
+position = Vector2(0, 0.666667)
+scale = Vector2(1.1166077, 1.0357088)
+
+[node name="CollisionShape2D" parent="playerdetector" index="0" unique_id=701016355]
+position = Vector2(0.5970465, -10.942587)
+
+[node name="EnemyDector" parent="." index="4" unique_id=257622221]
+position = Vector2(0, -6)
+
+[node name="CollisionShape2D" parent="EnemyDector" index="0" unique_id=1458006952]
+position = Vector2(0.6666667, -2.6666665)
+
+[node name="HealthBar" parent="." index="6" unique_id=1965284851]
+offset_top = -29.333334
+offset_bottom = -25.333334

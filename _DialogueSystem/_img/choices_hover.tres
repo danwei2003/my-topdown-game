@@ -1,0 +1,12 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://bc468pd1w85o0"]
+
+[ext_resource type="Texture2D" uid="uid://d4d0pbg13a1y1" path="res://_DialogueSystem/_img/gui/button/menu_hover.png" id="1_8wkhp"]
+
+[resource]
+content_margin_left = 45.0
+content_margin_top = 35.0
+content_margin_right = 45.0
+content_margin_bottom = 50.0
+texture = ExtResource("1_8wkhp")
+texture_margin_left = 40.0
+texture_margin_right = 40.0

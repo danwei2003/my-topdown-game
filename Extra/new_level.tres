@@ -1,0 +1,23 @@
+[gd_resource type="TileSet" format=3 uid="uid://c4yv0jxkftbpm"]
+
+[ext_resource type="Texture2D" uid="uid://c2oykelvt327i" path="res://Sprites/Tiles/Urban_walls.png" id="1_xlcu7"]
+[ext_resource type="Texture2D" uid="uid://bfx5a5stc0p6a" path="res://Sprites/Tiles/Urban_walls_nomoss.png" id="2_sbrne"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pxcf1"]
+texture = ExtResource("1_xlcu7")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-28.788166, -23.143429, 27.659218, -23.143429, 29.352646, 15.240791, -28.223692, 14.676323)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m3w71"]
+texture = ExtResource("2_sbrne")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-28.788166, -23.143429, 27.659218, -23.143429, 29.352646, 15.240791, -28.223692, 14.676323)
+
+[resource]
+tile_size = Vector2i(40, 60)
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 14
+sources/0 = SubResource("TileSetAtlasSource_pxcf1")
+sources/1 = SubResource("TileSetAtlasSource_m3w71")

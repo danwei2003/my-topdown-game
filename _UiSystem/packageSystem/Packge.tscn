@@ -1,0 +1,265 @@
+[gd_scene format=3 uid="uid://bnjg7n2ogs8el"]
+
+[ext_resource type="Script" uid="uid://so5vww7wcgvp" path="res://_UiSystem/packageSystem/packge.gd" id="1_bx8uo"]
+[ext_resource type="Texture2D" uid="uid://cerw3wj6rxpn2" path="res://_UiSystem/Imgs/packageBg.png" id="1_wpel8"]
+[ext_resource type="Texture2D" uid="uid://dkpc5y78hg1qw" path="res://_UiSystem/Imgs/titleBg.png" id="2_5byfq"]
+[ext_resource type="Texture2D" uid="uid://ueryw4qp4cp4" path="res://_UiSystem/Imgs/exitBtn.png" id="3_bx8uo"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_xo1f6"]
+texture = ExtResource("1_wpel8")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7uce1"]
+texture = ExtResource("3_bx8uo")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_f2fh0"]
+texture = ExtResource("3_bx8uo")
+modulate_color = Color(0.36, 0.36, 0.36, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jc5ht"]
+texture = ExtResource("3_bx8uo")
+modulate_color = Color(0.7, 0.7, 0.7, 1)
+
+[node name="Packge" type="Control" unique_id=71299255]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("1_bx8uo")
+
+[node name="InventoryPanel" type="PanelContainer" parent="." unique_id=901715942]
+custom_minimum_size = Vector2(800, 560)
+layout_mode = 1
+offset_right = 835.0
+offset_bottom = 670.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_xo1f6")
+
+[node name="M" type="MarginContainer" parent="InventoryPanel" unique_id=1153369367]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 25
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 20
+
+[node name="V" type="VBoxContainer" parent="InventoryPanel/M" unique_id=1917830338]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="HBoxContainer" parent="InventoryPanel/M/V" unique_id=611281156]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="InventoryPanel/M/V/Header" unique_id=1654581283]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Titlebackground" type="TextureRect" parent="InventoryPanel/M/V/Header" unique_id=1163046828]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+texture = ExtResource("2_5byfq")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="InventoryPanel/M/V/Header/Titlebackground" unique_id=1240557767]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.24705882, 0, 0, 1)
+theme_override_font_sizes/font_size = 35
+text = "物品欄"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Exit" type="Control" parent="InventoryPanel/M/V/Header" unique_id=383637089]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ExitBtn" type="TextureButton" parent="InventoryPanel/M/V/Header/Exit" unique_id=974753820]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -69.0
+offset_top = 19.0
+offset_right = -19.0
+offset_bottom = 69.0
+grow_horizontal = 0
+texture_normal = ExtResource("3_bx8uo")
+stretch_mode = 0
+
+[node name="Button" type="Button" parent="InventoryPanel/M/V/Header/Exit" unique_id=126233047]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 33.25
+offset_top = -26.25
+offset_right = 83.25
+offset_bottom = 23.75
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/normal = SubResource("StyleBoxTexture_7uce1")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_f2fh0")
+theme_override_styles/hover = SubResource("StyleBoxTexture_jc5ht")
+
+[node name="Control" type="Control" parent="InventoryPanel/M/V" unique_id=203555713]
+visible = false
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="InventoryPanel/M/V" unique_id=1444020246]
+custom_minimum_size = Vector2(0, 7)
+layout_mode = 2
+color = Color(1, 0.55, 0.55, 0.5137255)
+
+[node name="ScrollContainer" type="ScrollContainer" parent="InventoryPanel/M/V" unique_id=1040702141]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="GridContainer" type="GridContainer" parent="InventoryPanel/M/V/ScrollContainer" unique_id=1638142686]
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 3
+theme_override_constants/h_separation = 15
+theme_override_constants/v_separation = 15
+columns = 7
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2074110109]
+layout_mode = 0
+offset_left = 702.0
+offset_top = 11.0
+offset_right = 902.0
+offset_bottom = 561.0
+theme_override_constants/separation = 9
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1333338680]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button" unique_id=1042451705]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "新增劍"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=431513077]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button2" unique_id=148823046]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "刪除劍"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="VBoxContainer" unique_id=1699555262]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button3" unique_id=1834868566]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "新增盾"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button4" type="Button" parent="VBoxContainer" unique_id=601430755]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button4" unique_id=376518389]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "刪除盾"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button5" type="Button" parent="VBoxContainer" unique_id=584381404]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button5" unique_id=242510885]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "新增鑽石"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button6" type="Button" parent="VBoxContainer" unique_id=1460873982]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button6" unique_id=1630519419]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "新增鑽石*99"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button7" type="Button" parent="VBoxContainer" unique_id=1978701784]
+custom_minimum_size = Vector2(100, 70)
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Button7" unique_id=2143296017]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 26
+text = "刪除鑽石*10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button4" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button5" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button6" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button7" to="." method="_on_button_7_pressed"]

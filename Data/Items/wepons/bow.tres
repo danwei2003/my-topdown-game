@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cuxfwedvqsglb"]
+
+[ext_resource type="Texture2D" uid="uid://cokpaqxf4lwkk" path="res://Imgs/items/Bow and arrow_animation.png" id="1_xkpbu"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_nno3j"]
+
+[resource]
+script = ExtResource("2_nno3j")
+id = "bow"
+item_name = "弓"
+icon = ExtResource("1_xkpbu")
+hand_type = 1
+max_stack = 1
+description = "拉滿弓時似乎威力很大。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

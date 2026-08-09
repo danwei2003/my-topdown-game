@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bu044qr1u0s6c"]
+
+[ext_resource type="Texture2D" uid="uid://bcfphcwt0005q" path="res://Sprites/Tiles/Void_car.png" id="1_gbgwi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_f35ed"]
+size = Vector2(59, 40)
+
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1417097644]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=913144638]
+position = Vector2(1.5, -0.5)
+texture = ExtResource("1_gbgwi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1025593955]
+position = Vector2(1.5, -3)
+shape = SubResource("RectangleShape2D_f35ed")

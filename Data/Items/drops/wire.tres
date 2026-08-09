@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bkx6mlash6qbu"]
+
+[ext_resource type="Texture2D" uid="uid://baws606p7phu2" path="res://Imgs/items/Wire.png" id="1_l0eq1"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_18bhn"]
+
+[resource]
+script = ExtResource("2_18bhn")
+id = "wire"
+item_name = "電線"
+icon = ExtResource("1_l0eq1")
+stackable = true
+description = "怪物掉落的零件。\\n可於基地轉換"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

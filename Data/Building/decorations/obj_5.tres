@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://b25pposhynbyf"]
+
+[ext_resource type="Texture2D" uid="uid://dwdu7dv1um3uk" path="res://Imgs/buldings/Obj_img7.png" id="1_7fwt6"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_i7bqk"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_w2th5"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="4_3g65s"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_i7bqk")
+item = ExtResource("3_w2th5")
+amount = 99
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("4_3g65s")
+id = "obj_5"
+building_name = "後背包"
+icon = ExtResource("1_7fwt6")
+description = "增加探索時的背包格數"
+recipe = Array[ExtResource("2_i7bqk")]([SubResource("Resource_rr1bc")])
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

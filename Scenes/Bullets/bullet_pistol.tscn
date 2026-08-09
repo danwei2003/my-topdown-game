@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://bombkp6p448xf"]
+[gd_scene format=3 uid="uid://bombkp6p448xf"]
 
 [ext_resource type="Texture2D" uid="uid://62erre4aea2m" path="res://Sprites/Weapons/All_Fire_Bullet_Pixel_16x16_00.png" id="1_bh2mr"]
 [ext_resource type="Script" uid="uid://bm5ooc4y3j03w" path="res://Scenes/Bullets/bullet_pistol.gd" id="1_qnlom"]
@@ -51,7 +51,7 @@ radius = 5.0
 
 [node name="BulletPistol" type="Area2D" unique_id=1543906969]
 collision_layer = 8
-collision_mask = 4
+collision_mask = 5
 script = ExtResource("1_qnlom")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=307352384]

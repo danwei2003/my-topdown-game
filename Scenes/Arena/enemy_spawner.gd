@@ -29,11 +29,16 @@ func spawn_enemies(data: LevelData, room: LevelRoom) -> void:
 	var amount = randi_range(data.min_enemies_per_room, data.max_enemies_per_room)
 	enemies_killed = amount
 	for i in amount:
-		var random_scene = data.enemy_scenes.pick_random()
-		var Enemy: enemy = random_scene.instantiate()
-		enemies.append(Enemy)
-		get_parent().add_child(Enemy)
 		var spawn_local_pos = room.get_free_spawn_position()
 		var spawn_global_pos = room.to_global(spawn_local_pos)
+		var marker = Global.SPAWN_MARKER_SCENE.instantiate()
+		marker.global_position = spawn_global_pos
+		get_parent().add_child(marker)
+		await marker.get_child(0).animation_finished
+		marker.queue_free()
+		var random_scene = data.enemy_scenes.pick_random()
+		var Enemy: enemy = random_scene.instantiate()
+		get_parent().add_child(Enemy)
+		Enemy.parent_room=arena.current_room
 		Enemy.global_position = spawn_global_pos
-		
+		enemies.append(Enemy)

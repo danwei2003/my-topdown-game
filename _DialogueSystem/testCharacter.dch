@@ -1,0 +1,32 @@
+{
+"@path": "res://addons/dialogic/Resources/character.gd",
+"@subpath": NodePath(""),
+&"_translation_id": "",
+&"color": Color(0.42812502, 1, 1, 1),
+&"custom_info": {
+"prefix": "",
+"sound_mood_default": "",
+"sound_moods": {},
+"style": "",
+"suffix": ""
+},
+&"default_portrait": "Main Character",
+&"description": "就是個用來測試的人物",
+&"display_name": "測試員",
+&"mirror": false,
+&"nicknames": ["測試員"],
+&"offset": Vector2(0, 0),
+&"portraits": {
+"Main Character": {
+"export_overrides": {
+"image": "\"res://_DialogueSystem/_img/mainCharacter.png\""
+},
+"ignore_char_scale": false,
+"mirror": false,
+"offset": Vector2(0, 0),
+"scale": 1.0,
+"scene": ""
+}
+},
+&"scale": 1.0
+}

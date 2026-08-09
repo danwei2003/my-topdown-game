@@ -7,15 +7,23 @@ signal on_unit_dead
 
 var current_health: float
 var max_health: float
+@export var is_player: bool = false
+	
+
 
 func init_health(value: float) -> void:
 	current_health = value
 	max_health = value
+	if is_player:
+		EventBus.on_player_health_updated.emit(current_health, max_health)
+	
 
 func take_damage(value: float) -> void:
 	if current_health > 0:
 		current_health -= value
 		on_unit_damaged.emit(value)
+		if is_player:
+			EventBus.on_player_health_updated.emit(current_health, max_health)
 		
 		if current_health <= 0:
 			die()

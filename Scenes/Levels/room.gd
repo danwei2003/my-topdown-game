@@ -3,6 +3,7 @@ class_name LevelRoom
 
 @onready var player_spawn_pos: Marker2D = $PlayerSpawnPos
 @onready var tile_data: TileMapLayer = $TileData
+@export var item_positions: Array[Marker2D]
 
 @onready var room_walls: Dictionary[Vector2i, TileMapLayer] = {
 	Vector2i.UP: %WallUP,
@@ -33,12 +34,12 @@ func get_free_spawn_position() -> Vector2:
 	var tile_cood: Vector2i = tiles.pick_random()
 	return tile_data.map_to_local(tile_cood)
 
-func create_props(data: LevelData) -> void:
+func create_props(data: LevelData) -> void:#建立裝飾物品隨機生成
 	for i in data.max_props_per_room:
 		var tile_coord: Vector2i = tiles.pick_random()
 		var tile_pos: Vector2 = tile_data.map_to_local(tile_coord)
 		var random_prop: PackedScene = data.props.pick_random()
-		var instance: Area2D = random_prop.instantiate()
+		var instance: StaticBody2D = random_prop.instantiate()#自己更改類型
 		instance.position = tile_pos
 		add_child(instance)
 

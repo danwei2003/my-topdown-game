@@ -1,0 +1,151 @@
+[gd_scene format=3 uid="uid://cfxemcasthwtr"]
+
+[ext_resource type="Script" uid="uid://dpi3kxh2shev4" path="res://_Scenes/hud.gd" id="1_xu6ap"]
+[ext_resource type="Texture2D" uid="uid://b4whav2j83ywl" path="res://_DialogueSystem/_img/gui/cursor.png" id="2_8t51d"]
+[ext_resource type="Texture2D" uid="uid://cnp08t106qlxu" path="res://_UiSystem/Imgs/setting.png" id="3_uh3e7"]
+[ext_resource type="Texture2D" uid="uid://c6jhaix3xd0su" path="res://_UiSystem/Imgs/bag.png" id="4_hcb2m"]
+[ext_resource type="PackedScene" uid="uid://bnjg7n2ogs8el" path="res://_UiSystem/packageSystem/Packge.tscn" id="5_y5f5y"]
+[ext_resource type="PackedScene" uid="uid://b6ftxqk3kjnqe" path="res://_UiSystem/packageSystem/Intro.tscn" id="6_ytnjk"]
+[ext_resource type="PackedScene" uid="uid://dmk1c2o83alvy" path="res://_UiSystem/packageSystem/PlayerSheet.tscn" id="7_bnj1s"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pvu7f"]
+bg_color = Color(0.9019608, 0.76862746, 0.3764706, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.3, 0.26625, 0.165, 1)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[node name="HUD" type="CanvasLayer" unique_id=1463037424]
+script = ExtResource("1_xu6ap")
+specific_cursor_texture = ExtResource("2_8t51d")
+
+[node name="MainBtns" type="Panel" parent="." unique_id=400618278]
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 28.0
+offset_top = 52.0
+offset_right = 94.0
+offset_bottom = 176.0
+grow_vertical = 2
+size_flags_horizontal = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_pvu7f")
+
+[node name="MarginContainer" type="MarginContainer" parent="MainBtns" unique_id=1978011663]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 6
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 6
+theme_override_constants/margin_bottom = 6
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainBtns/MarginContainer" unique_id=953548169]
+layout_mode = 2
+alignment = 1
+
+[node name="SettingBtn" type="Button" parent="MainBtns/MarginContainer/VBoxContainer" unique_id=1709731042]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Icon" type="TextureRect" parent="MainBtns/MarginContainer/VBoxContainer/SettingBtn" unique_id=981633665]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_uh3e7")
+stretch_mode = 5
+
+[node name="InventoryBtn" type="Button" parent="MainBtns/MarginContainer/VBoxContainer" unique_id=377560658]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+
+[node name="Icon" type="TextureRect" parent="MainBtns/MarginContainer/VBoxContainer/InventoryBtn" unique_id=1165963882]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -16.0
+offset_top = -16.0
+offset_right = 16.0
+offset_bottom = 16.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("4_hcb2m")
+
+[node name="UIroot" type="Control" parent="." unique_id=868889729]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 105.0
+offset_top = 42.0
+offset_right = 105.0
+offset_bottom = 42.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.9, 0.9)
+
+[node name="Packge" parent="UIroot" unique_id=71299255 instance=ExtResource("5_y5f5y")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 415.0
+offset_top = 26.000004
+offset_right = 415.0
+offset_bottom = 26.000004
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="Intro" parent="UIroot" unique_id=78814147 instance=ExtResource("6_ytnjk")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 26.0
+offset_top = 435.0
+offset_right = 26.0
+offset_bottom = 435.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="PlayerSheet" parent="UIroot" unique_id=1859980735 instance=ExtResource("7_bnj1s")]
+layout_mode = 1
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 26.0
+offset_top = 26.0
+offset_right = 26.0
+offset_bottom = 26.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[connection signal="pressed" from="MainBtns/MarginContainer/VBoxContainer/SettingBtn" to="." method="_on_setting_btn_pressed"]
+[connection signal="pressed" from="MainBtns/MarginContainer/VBoxContainer/InventoryBtn" to="." method="_on_inventory_btn_pressed"]

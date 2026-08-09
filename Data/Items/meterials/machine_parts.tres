@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dmofdpdcmm3jo"]
+
+[ext_resource type="Texture2D" uid="uid://d07jaqdx1hokr" path="res://Imgs/items/Metal_objects.png" id="1_itcim"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_55auq"]
+
+[resource]
+script = ExtResource("2_55auq")
+id = "machine_parts"
+item_name = "零件"
+icon = ExtResource("1_itcim")
+stackable = true
+description = "資源。\\n可用於修復基地。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

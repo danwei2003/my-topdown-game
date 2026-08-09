@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://c8urureqwmgi5"]
+
+[ext_resource type="Texture2D" uid="uid://bfmea8hykyr16" path="res://Imgs/buldings/Obj_img8.png" id="1_om0in"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_3l123"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_amsyy"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="4_wjxlv"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_3l123")
+item = ExtResource("3_amsyy")
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("4_wjxlv")
+id = "obj_8"
+building_name = "時擺"
+icon = ExtResource("1_om0in")
+description = "滴答滴答"
+recipe = Array[ExtResource("2_3l123")]([SubResource("Resource_rr1bc")])
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

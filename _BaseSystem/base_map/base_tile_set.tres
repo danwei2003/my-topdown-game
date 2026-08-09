@@ -1,0 +1,23 @@
+[gd_resource type="TileSet" format=3 uid="uid://dgdfj7alb6dft"]
+
+[ext_resource type="Texture2D" uid="uid://vicrdte4ruwi" path="res://_BaseSystem/base_map/base_img.png" id="1_2jd87"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_stdvs"]
+texture = ExtResource("1_2jd87")
+texture_region_size = Vector2i(60, 40)
+0:0/0 = 0
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-30, -20, 30, -20, 30, 20, -30, 20)
+2:0/0 = 0
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-30, -20, 30, -20, 30, 20, -30, 20)
+3:0/0 = 0
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-30, -20, 30, -20, 30, 20, -30, 20)
+4:0/0 = 0
+4:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-30, -20, 30, -20, 30, 20, -30, 20)
+
+[resource]
+tile_size = Vector2i(60, 40)
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 2
+sources/7 = SubResource("TileSetAtlasSource_stdvs")
+tile_proxies/coords_level = [[0, Vector2i(0, 0)], [7, Vector2i(0, 0)], [1, Vector2i(0, 0)], [7, Vector2i(1, 0)], [2, Vector2i(0, 0)], [7, Vector2i(2, 0)], [3, Vector2i(0, 0)], [7, Vector2i(3, 0)], [4, Vector2i(0, 0)], [7, Vector2i(4, 0)]]

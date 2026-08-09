@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b6h0iees5cy72"]
+
+[ext_resource type="Texture2D" uid="uid://ty784ffqv22r" path="res://Imgs/items/Monster Oil.png" id="1_dnjki"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_wepa2"]
+
+[resource]
+script = ExtResource("2_wepa2")
+id = "monster_oil"
+item_name = "怪物機油"
+icon = ExtResource("1_dnjki")
+stackable = true
+description = "怪物掉落的零件。\\n可於基地轉換"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

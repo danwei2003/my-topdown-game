@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://calowaw0ampx1"]
+
+[ext_resource type="Texture2D" uid="uid://bqa1oxap2b21p" path="res://Imgs/buldings/Obj_img2.png" id="1_3som6"]
+[ext_resource type="Script" uid="uid://le0n1vu6s3ii" path="res://Data/Building/meterialsRequirement.gd" id="2_he33s"]
+[ext_resource type="Resource" uid="uid://dbs5kpulchp7t" path="res://Data/Items/meterials/wood.tres" id="3_d8vu2"]
+[ext_resource type="Resource" uid="uid://dp68jk2kwncuo" path="res://Data/Items/meterials/metal.tres" id="4_qdf5w"]
+[ext_resource type="Resource" uid="uid://dmofdpdcmm3jo" path="res://Data/Items/meterials/machine_parts.tres" id="5_r8h6u"]
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="6_v022b"]
+
+[sub_resource type="Resource" id="Resource_rr1bc"]
+script = ExtResource("2_he33s")
+item = ExtResource("3_d8vu2")
+amount = 10
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[sub_resource type="Resource" id="Resource_pk65k"]
+script = ExtResource("2_he33s")
+item = ExtResource("4_qdf5w")
+amount = 5
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[sub_resource type="Resource" id="Resource_r824o"]
+script = ExtResource("2_he33s")
+item = ExtResource("5_r8h6u")
+amount = 3
+metadata/_custom_type_script = "uid://le0n1vu6s3ii"
+
+[resource]
+script = ExtResource("6_v022b")
+id = "obj_2"
+building_name = "置物箱"
+icon = ExtResource("1_3som6")
+description = "甚麼都裝得下"
+recipe = Array[ExtResource("2_he33s")]([SubResource("Resource_rr1bc"), SubResource("Resource_pk65k"), SubResource("Resource_r824o")])
+special_effect = "放置一定量的物品"
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

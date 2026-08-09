@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="DialogicGlossary" format=3 uid="uid://g512hv45wo51"]
+
+[ext_resource type="Script" uid="uid://80elcodyqohb" path="res://addons/dialogic/Modules/Glossary/glossary_resource.gd" id="1_3euhg"]
+
+[resource]
+script = ExtResource("1_3euhg")
+entries = {
+"測試員": {
+"case_sensitive": true,
+"color": Color(0.6901961, 0.8784314, 0.9019608, 1),
+"enabled": true,
+"name": "測試員",
+"text": "一個測試補充說明的詞條",
+"title": "測試員"
+}
+}

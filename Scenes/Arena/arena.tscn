@@ -3,26 +3,47 @@
 [ext_resource type="Texture2D" uid="uid://dy8e3xkc5qdbp" path="res://Sprites/Interface/Tilemap/tilemap_packed.png" id="1_11not"]
 [ext_resource type="Script" uid="uid://cfxog03pcaelg" path="res://Scenes/Arena/arena.gd" id="1_qnyor"]
 [ext_resource type="Texture2D" uid="uid://b5o6og4r1humu" path="res://Sprites/Weapons/Tiles/tile_0025.png" id="2_0ibrr"]
-[ext_resource type="Texture2D" uid="uid://ccab6or5n1nai" path="res://Sprites/Players/tile_0000.png" id="2_qnyor"]
 [ext_resource type="Resource" uid="uid://d03k6hc36b7ko" path="res://Data/Level/level_01.tres" id="3_0ibrr"]
 [ext_resource type="Texture2D" uid="uid://dxp7naqy4gvku" path="res://Sprites/Interface/bar_under.png" id="3_fsjwy"]
 [ext_resource type="Texture2D" uid="uid://bvr7in7eey6cb" path="res://Sprites/Interface/bar_over.png" id="4_0ibrr"]
 [ext_resource type="Script" uid="uid://04ojk73wig8k" path="res://Scenes/Arena/enemy_spawner.gd" id="4_xt8pn"]
 [ext_resource type="Texture2D" uid="uid://cf2ypr83psjfm" path="res://Sprites/Interface/bar_health.png" id="5_vgwd8"]
+[ext_resource type="Texture2D" uid="uid://ccyw4vu5vi8eq" path="res://Sprites/Players/Niyu_standby_blink.png" id="6_vgng5"]
+[ext_resource type="PackedScene" uid="uid://cfxemcasthwtr" path="res://Scenes/UI/backpack.tscn" id="6_wbi20"]
 [ext_resource type="Texture2D" uid="uid://djtqrhxpxpjeg" path="res://Sprites/Interface/bar_mana.png" id="6_xt8pn"]
 [ext_resource type="Script" uid="uid://d1gjrob0oqjyv" path="res://Scenes/Arena/map_controller.gd" id="10_vgwd8"]
+[ext_resource type="PackedScene" uid="uid://dcuyhtpmu1q4g" path="res://Scenes/UI/settings_buttons.tscn" id="12_pa1tb"]
+[ext_resource type="Texture2D" uid="uid://cnkiu5jecgwsr" path="res://Sprites/coin.png" id="13_87vak"]
+[ext_resource type="LabelSettings" uid="uid://dgfbvypkd4v72" path="res://Extra/font_16.tres" id="14_vgng5"]
+[ext_resource type="AudioStream" uid="uid://ba0dl85nv328f" path="res://Sounds/coin-c.ogg" id="15_vgng5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nmnh2"]
+atlas = ExtResource("1_11not")
+region = Rect2(80.03322, 64.76025, 15.772217, 15.071236)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pa1tb"]
 atlas = ExtResource("1_11not")
 region = Rect2(48, 0, 48, 48)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbi20"]
+atlas = ExtResource("6_vgng5")
+region = Rect2(-1.8209991, 0.5, 130, 127)
+
 [node name="Arena" type="Node2D" unique_id=1938082295]
 script = ExtResource("1_qnyor")
 arena_cursor = ExtResource("2_0ibrr")
 level_data = ExtResource("3_0ibrr")
+game_cursor = ExtResource("2_0ibrr")
+menu_cursor = SubResource("AtlasTexture_nmnh2")
 
-[node name="EnemySpawner" type="Node2D" parent="." unique_id=83141526]
+[node name="EnemySpawner" type="Node2D" parent="." unique_id=83141526 node_paths=PackedStringArray("arena")]
 script = ExtResource("4_xt8pn")
+arena = NodePath("..")
+
+[node name="HUD" parent="." unique_id=1463037424 instance=ExtResource("6_wbi20")]
+layer = 2
+scale = Vector2(0.5, 0.5)
+transform = Transform2D(0.5, 0, 0, 0.5, 0, 0)
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=344890110]
 
@@ -49,13 +70,13 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -15.0
-offset_top = -15.0
-offset_right = 15.0
-offset_bottom = 15.0
+offset_left = -19.0
+offset_top = -20.0
+offset_right = 19.0
+offset_bottom = 18.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("2_qnyor")
+texture = SubResource("AtlasTexture_wbi20")
 expand_mode = 1
 stretch_mode = 5
 
@@ -78,6 +99,7 @@ texture_progress = ExtResource("5_vgwd8")
 
 [node name="ManaBar" type="TextureProgressBar" parent="UI/PlayerUI" unique_id=24431820]
 unique_name_in_owner = true
+visible = false
 custom_minimum_size = Vector2(80, 12)
 layout_mode = 0
 offset_top = 64.0
@@ -105,3 +127,60 @@ offset_right = 140.0
 offset_bottom = -20.0
 grow_vertical = 0
 script = ExtResource("10_vgwd8")
+
+[node name="SettingsButtons" parent="UI" unique_id=2082261513 instance=ExtResource("12_pa1tb")]
+process_mode = 3
+offset_left = -180.0
+offset_top = -98.0
+offset_right = 170.0
+offset_bottom = 122.0
+is_in_game = true
+
+[node name="Coins" type="Control" parent="UI" unique_id=427847890]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 3
+anchors_preset = 0
+offset_left = 5.0
+offset_top = 70.0
+offset_right = 45.0
+offset_bottom = 90.0
+
+[node name="TextureRect" type="TextureRect" parent="UI/Coins" unique_id=1177088902]
+custom_minimum_size = Vector2(20, 20)
+layout_mode = 0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("13_87vak")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TotalCoins" type="Label" parent="UI/Coins" unique_id=334889993]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 10.0
+offset_right = 50.0
+offset_bottom = 23.0
+text = "0"
+label_settings = ExtResource("14_vgng5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="health" type="Control" parent="UI" unique_id=1067461896]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="chealth" type="Label" parent="UI/health" unique_id=1655042651]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 50.0
+offset_right = 126.0
+offset_bottom = 73.0
+label_settings = ExtResource("14_vgng5")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CoinSound" type="AudioStreamPlayer" parent="UI" unique_id=1107820606]
+stream = ExtResource("15_vgng5")
+bus = &"SFX"

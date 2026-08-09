@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://bwsxuu0rtvn1x"]
+
+[ext_resource type="Texture2D" uid="uid://dahvtrs53e08m" path="res://Imgs/player/Shadow.png" id="1_jmr6l"]
+[ext_resource type="Script" uid="uid://coutja5j128eo" path="res://Imgs/player/player.gd" id="1_nqg7x"]
+[ext_resource type="Texture2D" uid="uid://dhmtd4okmkss3" path="res://Imgs/player/Players/Nio_blink1.jpg" id="2_jmr6l"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yepy0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_jmr6l"]
+
+[node name="player" type="CharacterBody2D" unique_id=1192546872]
+script = ExtResource("1_nqg7x")
+
+[node name="shadow" type="Sprite2D" parent="." unique_id=1732886087]
+self_modulate = Color(1, 1, 1, 0.63529414)
+scale = Vector2(5.920001, 2.8399985)
+texture = ExtResource("1_jmr6l")
+
+[node name="player" type="Sprite2D" parent="." unique_id=450224991]
+position = Vector2(0, -64)
+texture = ExtResource("2_jmr6l")
+
+[node name="CollisionShape" type="CollisionShape2D" parent="." unique_id=1410841088]
+position = Vector2(0, -59)
+scale = Vector2(4.57, 5.41)
+shape = SubResource("CircleShape2D_yepy0")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1005433097]
+position = Vector2(0, -23)
+offset = Vector2(0, -30)
+zoom = Vector2(2, 2)
+
+[node name="InteractionDetector" type="Area2D" parent="." unique_id=1663723800]
+
+[node name="InteractionShape" type="CollisionShape2D" parent="InteractionDetector" unique_id=1430987590]
+position = Vector2(0, -56.999996)
+scale = Vector2(10, 10)
+shape = SubResource("CircleShape2D_jmr6l")

@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bfskubl3lnsdw"]
+
+[ext_resource type="Texture2D" uid="uid://bisc6y7gp0v46" path="res://Imgs/items/gun.png" id="1_43vfd"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_bghcc"]
+
+[resource]
+script = ExtResource("2_bghcc")
+id = "gun"
+item_name = "槍"
+icon = ExtResource("1_43vfd")
+hand_type = 2
+max_stack = 1
+description = "榮恩這東西比魔杖更好用啊！"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

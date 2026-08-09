@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://dp68jk2kwncuo"]
+
+[ext_resource type="Texture2D" uid="uid://d4gdv5kg3tt35" path="res://Imgs/items/metal.png" id="1_55707"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_ek0cy"]
+
+[resource]
+script = ExtResource("2_ek0cy")
+id = "metal"
+item_name = "金屬"
+icon = ExtResource("1_55707")
+stackable = true
+description = "資源。\\n可用於修復基地。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

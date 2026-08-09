@@ -2,9 +2,11 @@
 
 [ext_resource type="PackedScene" uid="uid://bng6gt3j8ubfv" path="res://Scenes/enemy/enemy1.tscn" id="1_7ka4c"]
 [ext_resource type="Texture2D" uid="uid://vasb2ne13fd0" path="res://Sprites/Enemies/Sprites/tile_0011.png" id="2_yk7ru"]
+[ext_resource type="Resource" uid="uid://hmfc37f60wmn" path="res://Data/Weapons/Enemy/enemy_pistol.tres" id="2_yyteb"]
 [ext_resource type="Texture2D" uid="uid://b0f87t2su3byt" path="res://Sprites/Enemies/Sprites/tile_0010.png" id="3_yyteb"]
 [ext_resource type="Texture2D" uid="uid://cs16bhrafjd28" path="res://Sprites/Enemies/Sprites/tile_0008.png" id="4_66xlv"]
 [ext_resource type="Texture2D" uid="uid://dotdkqrc8qv7q" path="res://Sprites/Enemies/Sprites/tile_0009.png" id="5_gubw3"]
+[ext_resource type="PackedScene" uid="uid://c8potusltmnuf" path="res://Scenes/Weapons/weapon_controller.tscn" id="6_yk7ru"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_q7igc"]
 animations = [{
@@ -37,15 +39,26 @@ animations = [{
 }]
 
 [node name="enemy3" unique_id=468787777 instance=ExtResource("1_7ka4c")]
+enemy_type = "Weapon"
+dead_texture = ExtResource("2_yk7ru")
+weapon = ExtResource("2_yyteb")
 
 [node name="AnimatedSprite2D" parent="." index="1" unique_id=1318936456]
+position = Vector2(0, -12.666666)
 sprite_frames = SubResource("SpriteFrames_q7igc")
 animation = &"move"
-frame = 1
-frame_progress = 0.2988285
 
 [node name="CollisionShape2D" parent="." index="2" unique_id=1241320472]
-position = Vector2(0, -5)
+position = Vector2(0.6666667, -7.3333335)
 
 [node name="CollisionShape2D" parent="playerdetector" parent_id_path=PackedInt32Array(168247376) index="0" unique_id=701016355]
-position = Vector2(0, -8)
+position = Vector2(-0.4908091, -6.337586)
+
+[node name="EnemyDector" parent="." index="4" unique_id=257622221]
+position = Vector2(0, -4)
+
+[node name="CollisionShape2D" parent="EnemyDector" index="0" unique_id=1458006952]
+position = Vector2(1.3333333, -1.3333331)
+
+[node name="WeaponController" parent="." index="8" unique_id=1111186362 instance=ExtResource("6_yk7ru")]
+position = Vector2(0, -5)

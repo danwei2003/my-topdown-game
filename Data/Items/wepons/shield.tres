@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://b1p7ixb7akbp0"]
+
+[ext_resource type="Texture2D" uid="uid://hy8fngst0hh5" path="res://Imgs/items/shield.png" id="1_rdh2x"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_w21b7"]
+
+[resource]
+script = ExtResource("2_w21b7")
+id = "shield"
+item_name = "盾"
+icon = ExtResource("1_rdh2x")
+hand_type = 1
+max_stack = 1
+description = "普通的盾牌，可以抵禦攻擊。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

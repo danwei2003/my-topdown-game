@@ -1,7 +1,7 @@
-[gd_scene load_steps=4 format=3 uid="uid://dbc2a3hpttuix"]
+[gd_scene format=3 uid="uid://dbc2a3hpttuix"]
 
 [ext_resource type="Script" uid="uid://gpjo2dvdy0q6" path="res://Autoloads/transition.gd" id="1_esvv7"]
-[ext_resource type="Shader" uid="uid://5dlvmwdly1r0" path="res://transition.gdshader" id="2_h3pgc"]
+[ext_resource type="Shader" uid="uid://5dlvmwdly1r0" path="res://Shaders/transition.gdshader" id="2_h3pgc"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_h3pgc"]
 shader = ExtResource("2_h3pgc")

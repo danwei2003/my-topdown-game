@@ -7,7 +7,7 @@
 script = ExtResource("3_fbukh")
 weapon_name = "Sword"
 icon = ExtResource("1_ah4xp")
-damage = 0.6
+damage = 1.5
 cooldown = 0.15
 mana_cost = 0.1
 description = "普通短劍

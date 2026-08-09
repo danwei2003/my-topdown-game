@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://gogicsx218ew"]
+
+[ext_resource type="Texture2D" uid="uid://cjsbl1c6f3cm8" path="res://Imgs/items/Battery.png" id="1_ppg4o"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_561ot"]
+
+[resource]
+script = ExtResource("2_561ot")
+id = "battery"
+item_name = "電池"
+icon = ExtResource("1_ppg4o")
+stackable = true
+description = "資源。\\n可用於修復基地。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

@@ -1,0 +1,14 @@
+[gd_resource type="StyleBoxTexture" format=3 uid="uid://dapduwl50ggk6"]
+
+[ext_resource type="Texture2D" uid="uid://br7ikl1555x0p" path="res://_DialogueSystem/_img/gui/button/menu_idle.png" id="1_bt810"]
+
+[resource]
+content_margin_left = 45.0
+content_margin_top = 35.0
+content_margin_right = 45.0
+content_margin_bottom = 50.0
+texture = ExtResource("1_bt810")
+texture_margin_left = 40.0
+texture_margin_right = 40.0
+axis_stretch_horizontal = 2
+axis_stretch_vertical = 2

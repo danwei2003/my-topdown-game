@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bmemh18o38o02"]
+
+[ext_resource type="Texture2D" uid="uid://bs3d8q1yx4ghv" path="res://Imgs/items/Axe.png" id="1_d3rsa"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_6y4hq"]
+
+[resource]
+script = ExtResource("2_6y4hq")
+id = "axe"
+item_name = "斧頭"
+icon = ExtResource("1_d3rsa")
+hand_type = 2
+max_stack = 1
+description = "除了砍木頭外還能砍怪物。"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

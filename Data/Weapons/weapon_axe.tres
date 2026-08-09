@@ -7,7 +7,7 @@
 script = ExtResource("2_piikj")
 weapon_name = "Axe"
 icon = ExtResource("1_q05is")
-damage = 0.9
+damage = 3.0
 cooldown = 0.3
 mana_cost = 0.3
 description = "這是個好斧頭

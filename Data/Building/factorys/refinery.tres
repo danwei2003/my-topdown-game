@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="BuildingData" format=3 uid="uid://bhbp2kn0owgxs"]
+
+[ext_resource type="Script" uid="uid://bw35q0crw0c7f" path="res://Data/Building/building_data.gd" id="1_43otq"]
+[ext_resource type="Texture2D" uid="uid://hrhqpvalvhrb" path="res://Imgs/buldings/Refinery.png" id="1_selb3"]
+
+[sub_resource type="GDScript" id="GDScript_selb3"]
+
+[resource]
+script = ExtResource("1_43otq")
+building_name = "refinery"
+icon = ExtResource("1_selb3")
+build_type = 1
+description_title = "煉油廠"
+description = "用於加工怪物素材。"
+metadata/_custom_type_script = "uid://bw35q0crw0c7f"

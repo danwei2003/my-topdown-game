@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://cl3x8pata1h0x"]
+
+[ext_resource type="Script" uid="uid://dvl2srd83kwso" path="res://_BaseSystem/Templates/building.gd" id="1_bgdq3"]
+[ext_resource type="Texture2D" uid="uid://cvtve73if6wo8" path="res://_BaseSystem/_img/Obj_img1.png" id="1_ke8k2"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hd3a7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bgdq3"]
+
+[node name="building1" type="Area2D" unique_id=1663650776]
+scale = Vector2(2.065, 2.065)
+script = ExtResource("1_bgdq3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1502852298]
+scale = Vector2(1.205, 1.205)
+texture = ExtResource("1_ke8k2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1882175572]
+shape = SubResource("RectangleShape2D_hd3a7")
+
+[node name="BuildingCamera" type="Camera2D" parent="." unique_id=812923393]
+position = Vector2(-47.457626, 0)
+zoom = Vector2(2.3, 2.3)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1485224619]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2079027647]
+shape = SubResource("RectangleShape2D_bgdq3")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c75h7hp1no3fw"]
+
+[ext_resource type="Texture2D" uid="uid://dw22yqdi7swko" path="res://Imgs/items/Screw.png" id="1_maecp"]
+[ext_resource type="Script" uid="uid://qj04v2iuwnwv" path="res://Data/Items/item_data.gd" id="2_duc0k"]
+
+[resource]
+script = ExtResource("2_duc0k")
+id = "screw"
+item_name = "螺絲"
+icon = ExtResource("1_maecp")
+stackable = true
+description = "怪物掉落的零件。\\n可於基地轉換"
+metadata/_custom_type_script = "uid://qj04v2iuwnwv"

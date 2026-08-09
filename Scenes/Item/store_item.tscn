@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://dy4epenfhna7d"]
+
+[ext_resource type="Script" uid="uid://btaairmy23ph8" path="res://Scenes/Item/store_item.gd" id="1_0wv1p"]
+[ext_resource type="Texture2D" uid="uid://dw8ew530rlfr" path="res://Sprites/glow4.png" id="1_k2rw1"]
+[ext_resource type="Texture2D" uid="uid://0poobuecm0un" path="res://Sprites/Items/Item_White1.png" id="2_o7y3v"]
+[ext_resource type="FontFile" uid="uid://cmkei0r5t77jr" path="res://Font/Lilian.ttf" id="3_o7y3v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0wv1p"]
+radius = 31.016125
+
+[sub_resource type="Animation" id="Animation_0x7fn"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Glow:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_xl2jf"]
+resource_name = "idle"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Glow:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, 3.141592653589793, 6.283185307179586]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2fg75"]
+_data = {
+&"RESET": SubResource("Animation_0x7fn"),
+&"idle": SubResource("Animation_xl2jf")
+}
+
+[node name="StoreItem" type="Area2D" unique_id=1749483297]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_0wv1p")
+common_glow = Color(1, 1, 1, 1)
+rare_glow = Color(0.81462353, 0.25972465, 0.86473376, 1)
+epic_glow = Color(0.8079186, 0.70380914, 0.08477131, 1)
+
+[node name="Glow" type="Sprite2D" parent="." unique_id=1191957338]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_k2rw1")
+
+[node name="Sprite" type="Sprite2D" parent="." unique_id=20823235]
+texture = ExtResource("2_o7y3v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1371673457]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_0wv1p")
+
+[node name="Price" type="RichTextLabel" parent="." unique_id=650929552]
+offset_left = -21.0
+offset_top = -35.0
+offset_right = 19.0
+offset_bottom = 5.0
+theme_override_fonts/normal_font = ExtResource("3_o7y3v")
+theme_override_font_sizes/normal_font_size = 20
+bbcode_enabled = true
+text = "[code][img=10]Sprites/coin.png[/img][/code]50"
+fit_content = true
+scroll_active = false
+autowrap_mode = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1068597044]
+libraries/ = SubResource("AnimationLibrary_2fg75")
+autoplay = &"idle"
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

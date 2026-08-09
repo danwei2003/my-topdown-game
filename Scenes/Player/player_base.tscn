@@ -1,9 +1,9 @@
-[gd_scene load_steps=5 format=3 uid="uid://cl5w52buuny68"]
+[gd_scene format=3 uid="uid://cl5w52buuny68"]
 
 [ext_resource type="Script" uid="uid://lfehe7iqk626" path="res://Scenes/Player/player.gd" id="1_jfsk2"]
 [ext_resource type="Texture2D" uid="uid://dawvmsgg5mc6o" path="res://Sprites/Shadow.png" id="2_kxl1r"]
 [ext_resource type="PackedScene" uid="uid://67edgksddbbd" path="res://Scenes/Components/health_component.tscn" id="3_isex5"]
-[ext_resource type="Script" uid="uid://bbardracwn5ye" path="res://Scenes/Player/weapon_controller.gd" id="4_kpr8i"]
+[ext_resource type="PackedScene" uid="uid://c8potusltmnuf" path="res://Scenes/Weapons/weapon_controller.tscn" id="4_l7qia"]
 
 [node name="PlayerBase" type="CharacterBody2D" unique_id=476426118]
 collision_layer = 2
@@ -22,11 +22,11 @@ unique_name_in_owner = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=295977507]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1720277249]
+zoom = Vector2(0.8, 0.8)
 
 [node name="HealthComponent" parent="." unique_id=1027223520 instance=ExtResource("3_isex5")]
 
-[node name="WeaponController" type="Node2D" parent="." unique_id=6725654]
-script = ExtResource("4_kpr8i")
+[node name="WeaponController" parent="." unique_id=1111186362 instance=ExtResource("4_l7qia")]
 
 [connection signal="on_unit_damaged" from="HealthComponent" to="." method="_on_health_component_on_unit_damaged"]
 [connection signal="on_unit_dead" from="HealthComponent" to="." method="_on_health_component_on_unit_dead"]

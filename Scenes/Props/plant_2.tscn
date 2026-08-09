@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://fbregt8nv0tn"]
+[gd_scene format=3 uid="uid://fbregt8nv0tn"]
 
 [ext_resource type="PackedScene" uid="uid://chd47s5xpeial" path="res://Scenes/Props/plant_1.tscn" id="1_lq7t8"]
 [ext_resource type="Texture2D" uid="uid://b6i0q5i8rwf7l" path="res://Sprites/Tiles/tilemap_packed.png" id="2_engwf"]
@@ -14,6 +14,7 @@ size = Vector2(15, 31)
 
 [node name="Sprite2D" parent="." index="0" unique_id=204043991]
 position = Vector2(0, -16)
+scale = Vector2(3, 3)
 texture = SubResource("AtlasTexture_qhv5a")
 
 [node name="CollisionShape2D" parent="." index="1" unique_id=334612599]

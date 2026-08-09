@@ -1,0 +1,126 @@
+[gd_scene format=3 uid="uid://ng6ktv7cw4xb"]
+
+[ext_resource type="Texture2D" uid="uid://dw22yqdi7swko" path="res://Imgs/items/Screw.png" id="1_rj75y"]
+
+[node name="Factory1" type="Panel" unique_id=493270478]
+custom_minimum_size = Vector2(380, 150)
+layout_direction = 2
+
+[node name="M" type="MarginContainer" parent="." unique_id=957762373]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 10
+
+[node name="V" type="VBoxContainer" parent="M" unique_id=150134393]
+layout_mode = 2
+
+[node name="Htitle" type="HBoxContainer" parent="M/V" unique_id=1144548641]
+layout_mode = 2
+
+[node name="FacName" type="Label" parent="M/V/Htitle" unique_id=1125088001]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 20
+text = "機器名稱"
+vertical_alignment = 1
+
+[node name="Control" type="Control" parent="M/V/Htitle" unique_id=1437117126]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Time" type="Label" parent="M/V/Htitle" unique_id=1630407568]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 1
+theme_override_font_sizes/font_size = 16
+text = "剩餘時間：1h 24m 5s"
+vertical_alignment = 2
+
+[node name="Control2" type="Control" parent="M/V/Htitle" unique_id=1330806158]
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+
+[node name="Control" type="Control" parent="M/V" unique_id=163855995]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="H2" type="HBoxContainer" parent="M/V" unique_id=478674493]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="IconPanel" type="Panel" parent="M/V/H2" unique_id=332615903]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+
+[node name="Icon" type="TextureRect" parent="M/V/H2/IconPanel" unique_id=592981413]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_rj75y")
+expand_mode = 2
+
+[node name="TimePanel" type="Panel" parent="M/V/H2" unique_id=182316290]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="M" type="MarginContainer" parent="M/V/H2/TimePanel" unique_id=817100552]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="ColorRect" type="ColorRect" parent="M/V/H2/TimePanel/M" unique_id=1527513322]
+layout_mode = 2
+color = Color(0.3168, 0.72, 0.36384007, 1)
+
+[node name="H" type="HBoxContainer" parent="M/V" unique_id=208411153]
+visible = false
+layout_mode = 2
+alignment = 1
+
+[node name="Panel" type="Panel" parent="M/V/H" unique_id=509224694]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="Control" type="Control" parent="M/V/H" unique_id=145260424]
+visible = false
+custom_minimum_size = Vector2(5, 0)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="M/V/H" unique_id=1130908773]
+visible = false
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="produceBtn" type="Button" parent="M/V/H/HBoxContainer" unique_id=2016128862]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+text = "x1"
+
+[node name="produceBtn2" type="Button" parent="M/V/H/HBoxContainer" unique_id=803096722]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+text = "x5"
+
+[node name="produceBtn3" type="Button" parent="M/V/H/HBoxContainer" unique_id=236657137]
+custom_minimum_size = Vector2(35, 35)
+layout_mode = 2
+text = ">>"

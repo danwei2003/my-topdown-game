@@ -1,0 +1,505 @@
+[gd_scene format=3 uid="uid://dj7m4fw2pckhj"]
+
+[ext_resource type="Script" uid="uid://cq4y80in71geu" path="res://_BaseSystem/_UI/build/BuidScreen.gd" id="1_1cko3"]
+[ext_resource type="Script" uid="uid://dw1h1ju3hinie" path="res://_BaseSystem/_UI/build/BuidIntro.gd" id="2_1cko3"]
+[ext_resource type="Texture2D" uid="uid://dw22yqdi7swko" path="res://Imgs/items/Screw.png" id="2_5whbs"]
+[ext_resource type="PackedScene" uid="uid://ng6ktv7cw4xb" path="res://_BaseSystem/Templates/Factory.tscn" id="2_tkbhs"]
+[ext_resource type="Texture2D" uid="uid://cjsbl1c6f3cm8" path="res://Imgs/items/Battery.png" id="3_tkbhs"]
+[ext_resource type="PackedScene" uid="uid://cerexkt2doo8a" path="res://_BaseSystem/Templates/Price.tscn" id="5_5whbs"]
+
+[node name="BuidScreen" type="Control" unique_id=1910964252]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_1cko3")
+building_slot_scene = null
+
+[node name="BuidPanel" type="PanelContainer" parent="." unique_id=1876814221]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -832.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="M" type="MarginContainer" parent="BuidPanel" unique_id=967359620]
+layout_mode = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 20
+
+[node name="V" type="VBoxContainer" parent="BuidPanel/M" unique_id=42609093]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="BuidPanel/M/V" unique_id=1174740951]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "家園"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TabHeader" type="HBoxContainer" parent="BuidPanel/M/V" unique_id=682891875]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="BuidPanel/M/V/TabHeader" unique_id=1744064268]
+custom_minimum_size = Vector2(40, 0)
+layout_mode = 2
+
+[node name="Qbtn" type="Button" parent="BuidPanel/M/V/TabHeader" unique_id=147719723]
+visible = false
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "Q
+"
+
+[node name="btn1" type="Button" parent="BuidPanel/M/V/TabHeader" unique_id=2027124230]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "建造"
+
+[node name="Control2" type="Control" parent="BuidPanel/M/V/TabHeader" unique_id=1023026615]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+
+[node name="btn2" type="Button" parent="BuidPanel/M/V/TabHeader" unique_id=356478984]
+custom_minimum_size = Vector2(150, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "產線"
+
+[node name="Rbtn" type="Button" parent="BuidPanel/M/V/TabHeader" unique_id=966903908]
+visible = false
+custom_minimum_size = Vector2(50, 40)
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_font_sizes/font_size = 23
+text = "R"
+
+[node name="Control" type="Control" parent="BuidPanel/M/V" unique_id=77176839]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="Container" type="Control" parent="BuidPanel/M/V" unique_id=1834851978]
+custom_minimum_size = Vector2(0, 500)
+layout_mode = 2
+
+[node name="Build" type="Control" parent="BuidPanel/M/V/Container" unique_id=1500378368]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="BuidPanel/M/V/Container/Build" unique_id=1987171121]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+draw_focus_border = true
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 2
+
+[node name="M" type="MarginContainer" parent="BuidPanel/M/V/Container/Build/ScrollContainer" unique_id=2141731850]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 20
+
+[node name="GridContainer" type="GridContainer" parent="BuidPanel/M/V/Container/Build/ScrollContainer/M" unique_id=1664957484]
+layout_direction = 2
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 3
+theme_override_constants/h_separation = 17
+theme_override_constants/v_separation = 17
+columns = 4
+
+[node name="Factory" type="Control" parent="BuidPanel/M/V/Container" unique_id=170463134]
+visible = false
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="BuidPanel/M/V/Container/Factory" unique_id=1502205885]
+layout_direction = 3
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+draw_focus_border = true
+horizontal_scroll_mode = 3
+vertical_scroll_mode = 2
+
+[node name="M" type="MarginContainer" parent="BuidPanel/M/V/Container/Factory/ScrollContainer" unique_id=296656900]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 20
+
+[node name="V" type="VBoxContainer" parent="BuidPanel/M/V/Container/Factory/ScrollContainer/M" unique_id=2062322936]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Factory1" parent="BuidPanel/M/V/Container/Factory/ScrollContainer/M/V" unique_id=493270478 instance=ExtResource("2_tkbhs")]
+layout_mode = 2
+
+[node name="Control2" type="Control" parent="BuidPanel/M/V" unique_id=1562640083]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="Footer" type="HBoxContainer" parent="BuidPanel/M/V" unique_id=2067098222]
+layout_mode = 2
+size_flags_vertical = 8
+
+[node name="Control" type="Control" parent="BuidPanel/M/V/Footer" unique_id=1062178524]
+visible = false
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Ebtn" type="Button" parent="BuidPanel/M/V/Footer" unique_id=642728988]
+visible = false
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "E"
+
+[node name="Label" type="Label" parent="BuidPanel/M/V/Footer" unique_id=1357778923]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "確定"
+
+[node name="Control2" type="Control" parent="BuidPanel/M/V/Footer" unique_id=857573172]
+custom_minimum_size = Vector2(20, 0)
+layout_mode = 2
+
+[node name="Fbtn" type="Button" parent="BuidPanel/M/V/Footer" unique_id=1549943691]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "F"
+
+[node name="Label2" type="Label" parent="BuidPanel/M/V/Footer" unique_id=75457688]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "返回"
+
+[node name="BuidIntro" type="PanelContainer" parent="." unique_id=983766583]
+visible = false
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 0
+offset_left = 614.0
+offset_top = 464.0
+offset_right = 1114.0
+offset_bottom = 676.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+script = ExtResource("2_1cko3")
+
+[node name="M" type="MarginContainer" parent="BuidIntro" unique_id=1412761846]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 15
+
+[node name="V" type="VBoxContainer" parent="BuidIntro/M" unique_id=645750352]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="title" type="Label" parent="BuidIntro/M/V" unique_id=1131920789]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "建築名稱"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="intro" type="Label" parent="BuidIntro/M/V" unique_id=844819964]
+custom_minimum_size = Vector2(0, 70)
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "這是建築物說明框。"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="cost" type="Label" parent="BuidIntro/M/V" unique_id=1350256341]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.8249999, 0, 1)
+theme_override_font_sizes/font_size = 25
+text = "花費"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="H" type="HBoxContainer" parent="BuidIntro/M/V" unique_id=1003034791]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Ebtn" type="Button" parent="BuidIntro/M/V" unique_id=639821147]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 23
+text = "建造 "
+
+[node name="ProduceIntro" type="PanelContainer" parent="." unique_id=1675774703]
+visible = false
+custom_minimum_size = Vector2(500, 300)
+layout_mode = 0
+offset_left = 614.0
+offset_top = 210.0
+offset_right = 1114.0
+offset_bottom = 510.0
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="M" type="MarginContainer" parent="ProduceIntro" unique_id=506449594]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 15
+
+[node name="V" type="VBoxContainer" parent="ProduceIntro/M" unique_id=1358401736]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Control" type="Control" parent="ProduceIntro/M/V" unique_id=1071069772]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="Htitle" type="HBoxContainer" parent="ProduceIntro/M/V" unique_id=1378459861]
+layout_mode = 2
+theme_override_constants/separation = 15
+alignment = 1
+
+[node name="dropIcon" type="TextureRect" parent="ProduceIntro/M/V/Htitle" unique_id=2114121678]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("2_5whbs")
+expand_mode = 2
+
+[node name="Label" type="Label" parent="ProduceIntro/M/V/Htitle" unique_id=1077185668]
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "=>"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="matIcon" type="TextureRect" parent="ProduceIntro/M/V/Htitle" unique_id=1366200545]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+texture = ExtResource("3_tkbhs")
+expand_mode = 2
+
+[node name="title" type="Label" parent="ProduceIntro/M/V" unique_id=398780677]
+custom_minimum_size = Vector2(0, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "材料名稱"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="intro" type="Label" parent="ProduceIntro/M/V" unique_id=320131963]
+custom_minimum_size = Vector2(10, 10)
+layout_mode = 2
+text = "材料說明欄。"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="Control2" type="Control" parent="ProduceIntro/M/V" unique_id=1161730105]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+
+[node name="H" type="HBoxContainer" parent="ProduceIntro/M/V" unique_id=14848432]
+layout_mode = 2
+size_flags_vertical = 8
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="dropPanel" type="Panel" parent="ProduceIntro/M/V/H" unique_id=540708605]
+custom_minimum_size = Vector2(160, 85)
+layout_mode = 2
+
+[node name="V" type="VBoxContainer" parent="ProduceIntro/M/V/H/dropPanel" unique_id=807380435]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="cost" type="Label" parent="ProduceIntro/M/V/H/dropPanel/V" unique_id=1589381596]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.9019608, 0.8235294, 0, 1)
+text = "花費"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Price1" parent="ProduceIntro/M/V/H/dropPanel/V" unique_id=231080140 instance=ExtResource("5_5whbs")]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="ProduceIntro/M/V/H" unique_id=1821896856]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "=>"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="matPanel" type="Panel" parent="ProduceIntro/M/V/H" unique_id=753183425]
+custom_minimum_size = Vector2(160, 85)
+layout_mode = 2
+
+[node name="V" type="VBoxContainer" parent="ProduceIntro/M/V/H/matPanel" unique_id=794638435]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="get" type="Label" parent="ProduceIntro/M/V/H/matPanel/V" unique_id=1876441444]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_colors/font_color = Color(0.18899998, 0.9, 0.35489997, 1)
+text = "得到"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="Price1" parent="ProduceIntro/M/V/H/matPanel/V" unique_id=661569867 instance=ExtResource("5_5whbs")]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="CountPanel" type="Panel" parent="ProduceIntro/M/V" unique_id=1228064036]
+self_modulate = Color(1, 1, 1, 0)
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="M" type="MarginContainer" parent="ProduceIntro/M/V/CountPanel" unique_id=743729801]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 10
+
+[node name="V" type="VBoxContainer" parent="ProduceIntro/M/V/CountPanel/M" unique_id=951354565]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="H" type="HBoxContainer" parent="ProduceIntro/M/V/CountPanel/M/V" unique_id=79859032]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Control" type="Control" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=77043834]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=499169058]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+text = "<<"
+
+[node name="Button2" type="Button" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=721730458]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "-"
+
+[node name="Panel" type="Panel" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=1654498227]
+self_modulate = Color(1, 1, 1, 0.6117647)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="ProduceIntro/M/V/CountPanel/M/V/H/Panel" unique_id=1326952534]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button3" type="Button" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=1980237955]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "+"
+
+[node name="Button4" type="Button" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=1760858104]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+text = ">>"
+
+[node name="Control2" type="Control" parent="ProduceIntro/M/V/CountPanel/M/V/H" unique_id=611452781]
+custom_minimum_size = Vector2(30, 0)
+layout_mode = 2
+
+[node name="produceBtn" type="Button" parent="ProduceIntro/M/V/CountPanel/M/V" unique_id=1618434145]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+text = "生產"
+
+[node name="BuidPanel2" type="PanelContainer" parent="." unique_id=1706324210]
+visible = false
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -831.0
+offset_top = -360.0
+offset_bottom = 360.0
+grow_horizontal = 0
+grow_vertical = 2
+
+[connection signal="pressed" from="BuidPanel/M/V/TabHeader/btn1" to="." method="_on_btn_1_pressed"]
+[connection signal="pressed" from="BuidPanel/M/V/TabHeader/btn2" to="." method="_on_btn_2_pressed"]
+[connection signal="pressed" from="BuidPanel/M/V/Footer/Ebtn" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="BuidIntro/M/V/Ebtn" to="." method="_on_ebtn_pressed"]

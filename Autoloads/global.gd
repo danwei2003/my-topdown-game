@@ -4,6 +4,12 @@ var save_path = "user://save.json"
 
 const EXPLOSION_EFFECT_SCENE = preload("uid://de5fn8myqnhth")
 const DAMAGE_TEXT_SCENE = preload("uid://dx2y1t3ybnnp8")
+const SPAWN_MARKER_SCENE = preload("uid://b8hvlik8a6wft")
+const HIT_MATERIAL = preload("uid://drvl81dligbq5")
+const CHEST_SCENE = preload("uid://t1henmua0b6")
+
+
+
 
 var settings: Dictionary = {
 	"music": true,
@@ -32,6 +38,7 @@ var all_weapons: Dictionary[String, PackedScene] = {
 var player_ref:Player
 var selected_player: PlayerData
 var selected_weapon: WeaponData
+var coins:int
 
 func _ready() -> void:
 	load_data()

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://b2lfcpxii32th"]
+
+[ext_resource type="Script" uid="uid://b33cl2qn8712x" path="res://_BaseSystem/Templates/BuildingSlot.gd" id="1_wj33g"]
+[ext_resource type="Texture2D" uid="uid://d35paybqfrfdu" path="res://Imgs/buldings/Obj_img1.png" id="2_u825p"]
+
+[node name="Building1" type="Panel" unique_id=1994350875]
+custom_minimum_size = Vector2(80, 80)
+size_flags_horizontal = 0
+script = ExtResource("1_wj33g")
+
+[node name="M" type="MarginContainer" parent="." unique_id=2115998993]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 15
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+theme_override_constants/margin_bottom = 15
+
+[node name="Icon" type="TextureRect" parent="M" unique_id=21332396]
+layout_mode = 2
+texture = ExtResource("2_u825p")
+expand_mode = 2

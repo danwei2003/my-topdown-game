@@ -1,0 +1,148 @@
+[gd_scene format=3 uid="uid://dmk1c2o83alvy"]
+
+[ext_resource type="Texture2D" uid="uid://cerw3wj6rxpn2" path="res://_UiSystem/Imgs/packageBg.png" id="1_qy7tr"]
+[ext_resource type="Script" uid="uid://ngtxfwfobq3u" path="res://_UiSystem/packageSystem/player_sheet.gd" id="1_tgb8w"]
+[ext_resource type="Texture2D" uid="uid://cnejn4ovagl4a" path="res://_UiSystem/Imgs/itemBg.png" id="2_b1ho4"]
+[ext_resource type="Texture2D" uid="uid://cy5yvuoy6p1r6" path="res://_UiSystem/Imgs/player.png" id="3_lqsnq"]
+[ext_resource type="Script" uid="uid://dnhq8vmgn8te6" path="res://_UiSystem/packageSystem/EquipmentSlot.gd" id="4_0qeqv"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_b1ho4"]
+texture = ExtResource("1_qy7tr")
+
+[node name="PlayerSheet" type="Control" unique_id=1859980735]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tgb8w")
+
+[node name="PlayerPanel" type="PanelContainer" parent="." unique_id=1737782350]
+layout_mode = 1
+offset_right = 380.0
+offset_bottom = 398.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_b1ho4")
+
+[node name="M" type="MarginContainer" parent="PlayerPanel" unique_id=326345256]
+layout_mode = 2
+theme_override_constants/margin_left = 25
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 25
+
+[node name="V" type="VBoxContainer" parent="PlayerPanel/M" unique_id=2038668895]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="PlayerPanel/M/V" unique_id=848372474]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="PlayerPanel/M/V/Control" unique_id=1770558989]
+self_modulate = Color(0.79, 0.79, 0.79, 0.5529412)
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -75.0
+offset_top = -75.0
+offset_right = 75.0
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_b1ho4")
+expand_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="PlayerPanel/M/V/Control/TextureRect" unique_id=1401182874]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_lqsnq")
+
+[node name="Control2" type="Control" parent="PlayerPanel/M/V" unique_id=1291424319]
+custom_minimum_size = Vector2(0, 35)
+layout_mode = 2
+
+[node name="H" type="HBoxContainer" parent="PlayerPanel/M/V" unique_id=1808288677]
+custom_minimum_size = Vector2(300, 100)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+alignment = 1
+
+[node name="MainHand" type="TextureRect" parent="PlayerPanel/M/V/H" unique_id=105643747]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+size_flags_horizontal = 0
+texture = ExtResource("2_b1ho4")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="PlayerPanel/M/V/H/MainHand" unique_id=194108621]
+custom_minimum_size = Vector2(80, 30)
+layout_mode = 0
+offset_left = 11.0
+offset_top = -33.5
+offset_right = 91.0
+offset_bottom = -3.5
+theme_override_font_sizes/font_size = 21
+text = "主手"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="PlayerPanel/M/V/H/MainHand" unique_id=1166301355]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_0qeqv")
+
+[node name="Control" type="Control" parent="PlayerPanel/M/V/H" unique_id=135089517]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+
+[node name="OffHand" type="TextureRect" parent="PlayerPanel/M/V/H" unique_id=18816364]
+custom_minimum_size = Vector2(100, 100)
+layout_mode = 2
+texture = ExtResource("2_b1ho4")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="PlayerPanel/M/V/H/OffHand" unique_id=392210747]
+custom_minimum_size = Vector2(80, 30)
+layout_mode = 0
+offset_left = 11.0
+offset_top = -33.5
+offset_right = 91.0
+offset_bottom = -3.5
+theme_override_font_sizes/font_size = 21
+text = "副手"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Icon" type="TextureRect" parent="PlayerPanel/M/V/H/OffHand" unique_id=1925023684]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("4_0qeqv")

@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://cibgykako1lvi"]
+
+[ext_resource type="Script" uid="uid://bpacm1sg65c4a" path="res://_BaseSystem/Templates/factory_interac.gd" id="1_trxfd"]
+[ext_resource type="Texture2D" uid="uid://hrhqpvalvhrb" path="res://Imgs/buldings/Refinery.png" id="2_n5b6v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yepy0"]
+size = Vector2(84, 74)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n5b6v"]
+size = Vector2(63, 58)
+
+[node name="factory_interac1" type="Area2D" unique_id=1283956206]
+script = ExtResource("1_trxfd")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1210362370]
+texture = ExtResource("2_n5b6v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1801765443]
+shape = SubResource("RectangleShape2D_yepy0")
+
+[node name="FactoryCamera" type="Camera2D" parent="." unique_id=73278509]
+visible = false
+zoom = Vector2(2.555, 2.555)
+
+[node name="Ebtn" type="Panel" parent="." unique_id=1247869589]
+visible = false
+offset_left = -10.0
+offset_top = -65.0
+offset_right = 30.0
+offset_bottom = -25.0
+scale = Vector2(0.5, 0.5)
+
+[node name="Label" type="Label" parent="Ebtn" unique_id=149339187]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 21
+text = "E"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1942321081]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=662473037]
+position = Vector2(0.5, -1)
+shape = SubResource("RectangleShape2D_n5b6v")
